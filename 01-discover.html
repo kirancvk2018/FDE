@@ -31,7 +31,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;p
 <label class="choice"><input type="radio" name="opp" value="dash"><span><strong>Dashboard explainer</strong><span>Explains existing metrics but does not connect SOPs or external context.</span></span></label>
 <label>Why is this the best first opportunity?</label><textarea id="why" placeholder="Mention user, decision, value and why the scope is manageable..."></textarea><div class="actions"><button class="btn green" onclick="saveOpp()">Save opportunity brief</button><span id="saved" class="small"></span></div></section>
 <div class="navrow"><button class="btn secondary" onclick="prev()">← Previous stage</button><button class="btn" onclick="next()">Continue to next stage →</button></div><div class="footer">Fictional training scenario · Simulated data and system responses · No live systems are connected.</div></main><script>
-const pages=['index.html','01-fde-explainer.html','01-discover.html','02-investigate-define.html','03-design.html','04-build-integrate.html','05-secure-deploy.html'];
+const pages=['index.html','01-frostline-case.html','01-discover.html','02-investigate-define.html','03-design.html','04-build-integrate.html','05-secure-deploy.html'];
 const idx=+document.body.dataset.page;document.getElementById('progress').innerHTML=pages.map((p,i)=>`<a href="${p}" title="${p}" class="${i<idx?'done':i===idx?'current':''}"></a>`).join('');
 function state(){try{return JSON.parse(localStorage.getItem('frostlineFDE')||'{}')}catch(e){return {}}}
 function save(k,v){let s=state();s[k]=v;localStorage.setItem('frostlineFDE',JSON.stringify(s))}
